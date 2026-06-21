@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>简明指南 · 澳洲幸运10</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f0f2f5;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #1e2b3c;
+      padding: 2rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .page-wrap {
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    /* 柔和卡片层级 */
+    .card {
+      background: #ffffff;
+      border-radius: 22px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+      border: 1px solid #e6eaef;
+      padding: 2.2rem 2rem;
+      margin-bottom: 2rem;
+      transition: box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06), 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+
+    /* hero 区域——开场短句 */
+    .hero {
+      text-align: center;
+      padding: 3.2rem 1.8rem 2rem;
+      background: #ffffff;
+      border-radius: 28px;
+      border: 1px solid #e6eaef;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+      margin-bottom: 2.2rem;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: #eef3fa;
+      color: #2f4a6b;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.4px;
+      padding: 0.3rem 1rem;
+      border-radius: 30px;
+      margin-bottom: 1.2rem;
+      border: 1px solid #d9e1ee;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      color: #1b2b3e;
+    }
+
+    .hero .sub {
+      font-size: 1.1rem;
+      color: #4e627b;
+      max-width: 540px;
+      margin: 0.6rem auto 1.8rem;
+      line-height: 1.5;
+    }
+
+    hr.soft {
+      border: 0;
+      border-top: 1px solid #e1e7ef;
+      margin: 1.8rem 0 1.2rem;
+      width: 4rem;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* 承接段落 */
+    .intro p {
+      margin-bottom: 1.2rem;
+      font-size: 1rem;
+    }
+
+    .intro p:last-child {
+      margin-bottom: 0;
+    }
+
+    .intro a {
+      color: #2a5c8a;
+      text-decoration: none;
+      font-weight: 450;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s;
+    }
+
+    .intro a:hover {
+      border-bottom-color: #2a5c8a;
+    }
+
+    /* 特点列表 — 温和轻卡片 */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.2rem;
+    }
+
+    .feature-item {
+      background: #f8fafd;
+      border-radius: 18px;
+      padding: 1.2rem 1.5rem 1.2rem 1.8rem;
+      border-left: 4px solid #b8cce0;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.01);
+      transition: background 0.1s ease;
+    }
+
+    .feature-item:hover {
+      background: #f4f7fc;
+    }
+
+    .feature-item h3 {
+      font-weight: 500;
+      font-size: 1.1rem;
+      margin-bottom: 0.3rem;
+      color: #1f334b;
+    }
+
+    .feature-item p {
+      font-size: 0.95rem;
+      color: #3e536a;
+      margin: 0;
+    }
+
+    /* 场景提示 & 温和提醒 */
+    .notice-box {
+      background: #f6f9fe;
+      border-radius: 20px;
+      border: 1px solid #dce4ef;
+      padding: 1.6rem 1.8rem;
+      margin: 1.8rem 0 0.6rem;
+      font-size: 0.95rem;
+    }
+
+    .notice-box strong {
+      color: #1d3853;
+      font-weight: 500;
+    }
+
+    .notice-box .small-icon {
+      display: inline-block;
+      background: #dce6f2;
+      border-radius: 50%;
+      width: 1.6rem;
+      height: 1.6rem;
+      line-height: 1.6rem;
+      text-align: center;
+      font-size: 0.9rem;
+      margin-right: 0.4rem;
+    }
+
+    /* FAQ 摘要风格 */
+    .faq-mini {
+      margin-top: 0.5rem;
+    }
+
+    .faq-q {
+      font-weight: 450;
+      margin-top: 1.2rem;
+      color: #1f3147;
+    }
+
+    .faq-a {
+      margin-top: 0.2rem;
+      padding-left: 1rem;
+      border-left: 2px solid #d8e2ef;
+      color: #3f5773;
+    }
+
+    .faq-q:first-of-type {
+      margin-top: 0.2rem;
+    }
+
+    /* 温和结尾 */
+    .gentle-footer {
+      text-align: center;
+      padding: 1.8rem 1rem 0.6rem;
+      font-size: 0.9rem;
+      color: #556c87;
+      border-top: 1px solid #e2e8f1;
+      margin-top: 2.2rem;
+    }
+
+    .gentle-footer a {
+      color: #2f5b8a;
+      text-decoration: none;
+      border-bottom: 1px solid #c9d7e9;
+    }
+
+    .gentle-footer a:hover {
+      border-bottom-color: #2f5b8a;
+    }
+
+    /* 响应式 */
+    @media (min-width: 580px) {
+      .feature-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .hero h1 {
+        font-size: 1.9rem;
+      }
+      .card {
+        padding: 1.6rem 1.2rem;
+      }
+      .feature-item {
+        padding: 1rem 1.2rem;
+      }
+      body {
+        padding: 1.2rem 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <!-- 开场短句 hero -->
+  <div class="hero">
+    <span class="hero-tag">📘 简明指南</span>
+    <h1>澳洲幸运10</h1>
+    <p class="sub">一份温和的访问备忘 · 从基础了解到日常提醒</p>
+    <hr class="soft">
+    <p style="font-size:0.95rem; color:#4f6682; max-width:480px; margin:0 auto;">
+      慢慢来，比什么都重要。
+    </p>
+  </div>
+
+  <!-- 承接段落 -->
+  <div class="card intro">
+    <p>
+      假如你刚开始接触 <a href="https://webs-aus10.com">澳洲幸运10</a>，或许会发现它的节奏和很多平台不太一样。这个页面不是为了推销什么，而是想提供一个清爽的起点——当你需要了解规则、查看历史走向，或者单纯想熟悉界面布局时，能有一条清晰的路径。
+    </p>
+    <p>
+      很多人习惯先浏览整体结构，再细看具体玩法。澳洲幸运10 的页面设计偏向直观，数据排列也比较整齐。如果你愿意花十几分钟把主要栏目点开看一看，大部分疑惑基本都能在页面里找到答案。
+    </p>
+  </div>
+
+  <!-- 特点列表 -->
+  <div class="card">
+    <h2 style="font-weight:450; font-size:1.3rem; margin-bottom:0.2rem; color:#1f334b;">日常使用中几个值得留意的特点</h2>
+    <p style="color:#4a607c; font-size:0.93rem; margin-bottom:1.5rem;">基于常见体验整理，并非官方说明</p>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <h3>📊 数据视图</h3>
+        <p>开奖信息以表格和趋势图展示，数字更新及时。建议留意页面刷新间隔，避免误解最新状态。</p>
+      </div>
+      <div class="feature-item">
+        <h3>🧭 导航结构</h3>
+        <p>顶部菜单区分了主要功能模块，初次访问可依次浏览，不用急于操作。</p>
+      </div>
+      <div class="feature-item">
+        <h3>⚙️ 账户设置</h3>
+        <p>个人中心里包含基础设置和安全选项，建议先检查通知偏好与隐私相关项目。</p>
+      </div>
+      <div class="feature-item">
+        <h3>📱 移动端适配</h3>
+        <p>手机浏览器访问时布局会自适应，部分交互按钮位置略有变化，可以提前熟悉一下。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 场景提示 + 温和提醒 -->
+  <div class="card">
+    <h2 style="font-weight:450; font-size:1.2rem; margin-bottom:0.8rem; color:#1f334b;">几个日常场景小提醒</h2>
+
+    <div class="notice-box">
+      <span class="small-icon">🕊</span> <strong>初访者：</strong> 先花几分钟浏览首页和规则页，比直接深入某个功能更稳妥。大多数疑问都能在页面文字中找到线索。
+    </div>
+
+    <div class="notice-box" style="margin-top:0.6rem;">
+      <span class="small-icon">🔄</span> <strong>信息核对：</strong> 如果你同时参考多个来源，注意时间戳是否对齐。建议以 <a href="https://webs-aus10.com">澳洲幸运10</a> 当前页面显示为准。
+    </div>
+
+    <div class="notice-box" style="margin-top:0.6rem; margin-bottom:0;">
+      <span class="small-icon">📌</span> <strong>关于习惯：</strong> 设置一个简单的浏览节奏——比如先看公告，再查数据，最后再决定下一步。保持自己的步调。
+    </div>
+
+    <!-- FAQ 摘要 -->
+    <div class="faq-mini">
+      <div class="faq-q">❓ 常见疑问片段</div>
+      <div class="faq-a">如何快速定位某个日期的记录？ —— 在数据页使用筛选功能，按日期或期数查找即可。</div>
+      <div class="faq-a" style="margin-top:0.6rem;">页面偶尔加载慢怎么办？ —— 刷新一次或检查本地网络，通常可以恢复正常。</div>
+    </div>
+  </div>
+
+  <!-- 温和结尾 -->
+  <div class="card" style="background:#fafcff; padding-bottom:2rem;">
+    <p style="font-size:1rem; color:#2c4059;">
+      希望这份简短的介绍能让你在访问 <a href="https://webs-aus10.com">澳洲幸运10</a> 时感到更从容。不管你是出于兴趣还是其他原因点开这个页面，记得按照自己的节奏来就好。
+    </p>
+    <p style="color:#4a617e; margin-top:1.2rem; font-size:0.95rem;">
+      保持轻松，保持清醒 —— 浏览过程中如果遇到不确定的地方，多看一眼页面说明就足够了。
+    </p>
+  </div>
+
+  <div class="gentle-footer">
+    <span>一份安静的备忘 · 祝好</span><br>
+    <span style="font-size:0.85rem; color:#6b85a3;">&copy; 2025 · 内容仅供参考</span>
+  </div>
+
+</div>
+</body>
+</html>
